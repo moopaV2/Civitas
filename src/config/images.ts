@@ -31,8 +31,14 @@ import type { ImageMetadata } from 'astro';
 
 // ── Hero ──────────────────────────────────────────────────────────────────────
 // Logo used for the homepage hero.
-import heroImage from '../assets/images/logo.png';
-export { heroImage };
+import oneImage from '../assets/images/1.png';
+import twoImage from '../assets/images/2.png';
+import threeImage from '../assets/images/3.png';
+import fourImage from '../assets/images/4.png';
+import fiveImage from '../assets/images/5.png';
+import sixImage from '../assets/images/6.png';
+import logoImage from '../assets/images/logo.png';
+export { logoImage };
 
 // ── About ─────────────────────────────────────────────────────────────────────
 // Recommended: portrait or square, at least 900 × 700 px
@@ -77,12 +83,12 @@ const discovered = Object.entries(
 // Unsplash placeholders used when the gallery folder is empty.
 // Replace by adding your own images — the placeholders are removed automatically.
 const placeholders: GalleryImage[] = [
-  { src: 'https://images.unsplash.com/photo-1772567732969-c1506edf80a0?w=600&q=80', alt: 'Completed kitchen renovation' },
-  { src: 'https://images.unsplash.com/photo-1523413363574-c30aa1c2a516?w=600&q=80', alt: 'Bathroom remodel with modern fixtures' },
-  { src: 'https://images.unsplash.com/photo-1761166518480-49279513d65f?w=600&q=80', alt: 'Fresh landscaping and walkway installation' },
-  { src: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&q=80', alt: 'Interior painting and trim work' },
-  { src: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80', alt: 'Electrical panel upgrade' },
-  { src: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80', alt: 'Deck construction and staining' },
+  { src: oneImage, alt: 'a' },
+  { src: twoImage, alt: 'b' },
+  { src: threeImage, alt: 'c' },
+  { src: fourImage, alt: 'd' },
+  { src: fiveImage, alt: 'e' },
+  { src: sixImage, alt: 'f' },
 ];
 
 export const galleryImages: GalleryImage[] = discovered.length > 0 ? discovered : placeholders;

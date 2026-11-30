@@ -113,7 +113,7 @@ export const siteData = {
   // ── Trust bar items (homepage strip) ─────────────────────────────────────
   trustItems: [
     { label: 'Hi' },
-    { label: 'Uh' },
+    { label: 'How\'s it going' },
     { label: 'You can put numbers here too', value: '987986' },
     { label: 'put like some stats', value: '2,500+' },
   ],
