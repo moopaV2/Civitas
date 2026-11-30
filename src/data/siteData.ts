@@ -101,9 +101,9 @@ export const siteData = {
       'Every member of our crew is licensed, insured, and background-checked. We treat your property with the same care we\'d give our own, and we stand behind every job with a satisfaction guarantee.',
     ],
     team: [
-      { name: 'Jayaj Bhatnagar', role: 'Founder & President', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80' },
-      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80' },
-      { name: 'David Chen', role: 'Senior Technician', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80' },
+      { name: 'Jayaj Bhatnagar', role: 'Founder & President', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
+      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
+      { name: 'David Chen', role: 'Senior Technician', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
     ],
   },
 
