@@ -66,47 +66,47 @@ export const siteData = {
   // ── Services ─────────────────────────────────────────────────────────────
   services: [
     {
-      title: 'General Repairs',
+      title: 'Smth tuff',
       description:
-        'From leaky faucets to broken drywall, our team handles everyday repairs quickly and professionally. We diagnose the issue, explain your options, and get it fixed — no surprises on the bill.',
+        'put smth that sounds good here',
     },
     {
-      title: 'Installations',
+      title: 'another thing',
       description:
-        'New fixtures, appliances, water heaters, ceiling fans, and more. We ensure every installation is up to code, properly tested, and backed by our workmanship guarantee.',
+        'just keep listing things here idk',
     },
     {
-      title: 'Inspections',
+      title: 'another thing',
       description:
-        'Comprehensive property inspections for homebuyers, sellers, and proactive homeowners. We identify potential issues before they become expensive emergencies.',
+        'im running out of things to say',
     },
     {
-      title: 'Remodeling',
+      title: 'another one',
       description:
-        'Kitchen and bathroom remodels, basement finishing, and whole-home renovations. We manage the project from design through final walkthrough so you can enjoy the transformation.',
+        'how\'s your day going?',
     },
     {
-      title: 'Emergency Service',
+      title: 'there\'s more T-T',
       description:
-        "Burst pipes, electrical outages, and other urgent problems don't wait — and neither do we. Our emergency line is staffed 24/7 for rapid response when you need it most.",
+        "what yall thing about the site",
     },
     {
-      title: 'Maintenance Plans',
+      title: 'finally its done',
       description:
-        'Regular preventive maintenance keeps your systems running efficiently and extends their lifespan. Ask about our seasonal service packages for year-round peace of mind.',
+        'im done :D',
     },
   ],
 
   // ── About page ───────────────────────────────────────────────────────────
   about: {
     story: [
-      'What started as a one-person operation has grown into a trusted local team. For over 15 years, we\'ve served homeowners and businesses with reliable, high-quality work — and we plan to keep doing just that for decades to come.',
-      'Every member of our crew is licensed, insured, and background-checked. We treat your property with the same care we\'d give our own, and we stand behind every job with a satisfaction guarantee.',
+      'yap about like civitas',
+      'more yap',
     ],
     team: [
       { name: 'Jayaj Bhatnagar', role: 'Founder & President', image: jayajImage },
       { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', image: sumedhImage },
-      { name: 'David Chen', role: 'Senior Technician', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
+      { name: 'theres no 3rd person', role: 'ykw imma glaze myself for making the site', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
     ],
   },
 
