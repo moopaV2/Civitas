@@ -109,10 +109,10 @@ export const siteData = {
 
   // ── Trust bar items (homepage strip) ─────────────────────────────────────
   trustItems: [
-    { label: 'Licensed' },
-    { label: 'Fully Insured' },
-    { label: 'Years Experience', value: '15+' },
-    { label: 'Jobs Completed', value: '2,500+' },
+    { label: 'Hi' },
+    { label: 'Uh' },
+    { label: 'You can put numbers here too', value: '987986' },
+    { label: 'put like some stats', value: '2,500+' },
   ],
 
   // ── Footer nav columns ──────────────────────────────────────────────────
