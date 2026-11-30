@@ -11,6 +11,9 @@
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
+import jayajImage from '../assets/images/jayaj.png';
+import sumedhImage from '../assets/images/sumedh.png';
+
 export const siteData = {
   // ── Business identity ────────────────────────────────────────────────────
   name: 'Civitas',
@@ -101,8 +104,8 @@ export const siteData = {
       'Every member of our crew is licensed, insured, and background-checked. We treat your property with the same care we\'d give our own, and we stand behind every job with a satisfaction guarantee.',
     ],
     team: [
-      { name: 'Jayaj Bhatnagar', role: 'Founder & President', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
-      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
+      { name: 'Jayaj Bhatnagar', role: 'Founder & President', image: jayajImage },
+      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', image: sumedhImage },
       { name: 'David Chen', role: 'Senior Technician', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
     ],
   },
