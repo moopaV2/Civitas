@@ -1,81 +1,69 @@
-/**
- * ─────────────────────────────────────────────────────────────────────────────
- * TERMS OF SERVICE — edit the sections below with your own terms.
- * ─────────────────────────────────────────────────────────────────────────────
- * Each section has a `heading` and a `content` array of paragraphs.
- * Add, remove, or reorder sections as needed for your business.
- *
- * The `effectiveDate` is displayed at the top of the page.
- * ─────────────────────────────────────────────────────────────────────────────
- */
-
 export const termsOfService = {
-  effectiveDate: 'September 1, 2026',
+  effectiveDate: 'December 9, 2026',
 
   sections: [
     {
-      heading: 'Acceptance of Terms',
+      heading: 'Eligibility & Accounts',
       content: [
-        'By accessing or using our website and services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.',
+        'You must be at least 13 years old (or the minimum legal age in your jurisdiction) to access or use Civitas.',
+        'You are responsible for providing accurate registration details, keeping your password confidential, and all activity that occurs under your account. Please notify us immediately at researchcivitas@gmail.com if you suspect unauthorized access.',
       ],
     },
     {
-      heading: 'Services',
+      heading: 'User-Generated Content',
       content: [
-        'We provide general contracting, repair, installation, inspection, remodeling, and maintenance services as described on our website. All services are subject to availability and may vary by location.',
-        'Specific terms for individual projects — including scope of work, timelines, and pricing — will be outlined in a separate written estimate or contract provided before work begins.',
+        'You retain ownership of the posts, uploads, messages, and other content you create and submit to Civitas ("User Content"), and you represent that you have the necessary rights to share it without infringing on any third party’s intellectual property, privacy, or legal rights.',
+        'By submitting User Content, you grant Civitas a worldwide, non-exclusive, royalty-free, transferable license to host, store, display, reproduce, distribute, and format your User Content as needed to operate, display, and promote the Service until you delete your content or account (except where shared or cached by others).',
       ],
     },
     {
-      heading: 'Estimates & Pricing',
+      heading: 'Prohibited Conduct',
       content: [
-        'Estimates are provided based on the information available at the time of assessment. Actual costs may vary if unforeseen conditions are discovered during the course of work. We will communicate any changes to scope or pricing before proceeding.',
-        'Payment terms, accepted methods, and any deposit requirements will be specified in your individual service agreement.',
-      ],
-    },
-    {
-      heading: 'Scheduling & Cancellations',
-      content: [
-        'We make every effort to arrive within the scheduled time window. However, service times may occasionally shift due to weather, prior job complexity, or emergency calls.',
-        'If you need to reschedule or cancel an appointment, please contact us at least 24 hours in advance. Cancellation fees may apply for missed appointments without adequate notice.',
-      ],
-    },
-    {
-      heading: 'Warranties & Guarantees',
-      content: [
-        'We stand behind our workmanship and offer a satisfaction guarantee on all services performed. Specific warranty terms will be detailed in your service agreement.',
-        'Warranties do not cover damage caused by misuse, neglect, acts of nature, or modifications made by others after our work is completed.',
-      ],
-    },
-    {
-      heading: 'Limitation of Liability',
-      content: [
-        'To the fullest extent permitted by law, our total liability for any claim arising from our services shall not exceed the amount you paid for the specific service giving rise to the claim.',
-        'We are not liable for indirect, incidental, or consequential damages, including lost profits or data, even if we have been advised of the possibility of such damages.',
+        'When using Civitas, you agree not to post unlawful, defamatory, harassing, hateful, sexually explicit, violent, or spam content, upload malware or malicious code, send phishing links or unauthorized advertisements, impersonate others, use unauthorized bots, or attempt to disrupt, scrape, or reverse-engineer the Service.',
+        'We reserve the right (but have no obligation) to review, remove, or restrict any User Content and to suspend or terminate accounts that violate these Terms at our sole discretion.',
       ],
     },
     {
       heading: 'Intellectual Property',
       content: [
-        'All content on this website — including text, images, logos, and design — is our property or used with permission and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works from this content without our written consent.',
+        'All original articles, branding, logos, site design, and software provided by Civitas (excluding User Content) are the property of Civitas and protected by applicable intellectual property laws. You may not copy, reproduce, or distribute our proprietary materials without prior written permission.',
       ],
     },
     {
-      heading: 'Governing Law',
+      heading: 'Third-Party Links & Services',
       content: [
-        'These Terms of Service are governed by and construed in accordance with the laws of the state in which our business is registered, without regard to conflict of law principles.',
+        'Civitas may contain links to third-party websites or rely on third-party tools such as analytics providers. We do not control or endorse third-party sites and are not responsible for their content, practices, or policies.',
+      ],
+    },
+    {
+      heading: 'Disclaimer of Warranties',
+      content: [
+        'The Service is provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not guarantee that Civitas will be uninterrupted, error-free, or completely secure.',
+      ],
+    },
+    {
+      heading: 'Limitation of Liability & Indemnification',
+      content: [
+        'To the maximum extent permitted by law, Civitas and its operators are not liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or goodwill arising out of or related to your use of the Service.',
+        'You agree to defend, indemnify, and hold harmless Civitas and its operators from any claims, liabilities, damages, and expenses (including reasonable attorneys’ fees) arising from your use of the Service, your User Content, or your violation of these Terms.',
+      ],
+    },
+    {
+      heading: 'Governing Law & Dispute Resolution',
+      content: [
+        'These Terms are governed by and construed in accordance with the laws of the State of California, without regard to conflict-of-law principles. Any disputes arising under these Terms will be resolved exclusively in the state or federal courts located in San Diego County, California.',
       ],
     },
     {
       heading: 'Changes to These Terms',
       content: [
-        'We reserve the right to update these Terms of Service at any time. Changes will be posted on this page with a revised effective date. Your continued use of our website or services after changes are posted constitutes acceptance of the updated terms.',
+        'We reserve the right to modify these Terms at any time and will post the updated Terms on this page with a new effective date. Your continued use of Civitas after changes are posted constitutes acceptance of the revised Terms.',
       ],
     },
     {
       heading: 'Contact Us',
       content: [
-        'If you have questions about these Terms of Service, please contact us using the information on our Contact page.',
+        'If you have questions or concerns about these Terms of Service, please contact us at researchcivitas@gmail.com or reach out from San Diego, California, USA.',
       ],
     },
   ],
