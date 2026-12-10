@@ -30,8 +30,8 @@ const { about } = siteData;
         />
       </div>
       <div class="space-y-5">
-        <span class="text-topper font-bold uppercase tracking-widest text-accent">Our Story</span>
-        <h2 class="font-heading text-h2 font-bold uppercase text-text">like a tagline or smth</h2>
+        <span class="text-topper font-bold uppercase tracking-widest text-accent">About Civitas</span>
+        <h2 class="font-heading text-h2 font-bold uppercase text-text">Our Story</h2>
         {about.story.map((paragraph) => (
           <p class="text-text-muted leading-relaxed">{paragraph}</p>
         ))}
@@ -43,12 +43,12 @@ const { about } = siteData;
   <section class="bg-surface py-section">
     <div class="mx-auto max-w-site px-4 sm:px-6">
       <div class="mx-auto mb-10 max-w-2xl text-center">
-        <span class="text-topper font-bold uppercase tracking-widest text-accent">Our Team</span>
-        <h2 class="mt-2 font-heading text-h2 font-bold uppercase text-text">Meet the crew</h2>
+        <span class="text-topper font-bold uppercase tracking-widest text-accent">Student-Led Research and Collaboration</span>
+        <h2 class="mt-2 font-heading text-h2 font-bold uppercase text-text">Our Team</h2>
       </div>
 
       <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-        {about.team.map(({ name, role, image }) => (
+        {about.team.map(({ name, role, number, email, image }) => (
           <div class="overflow-hidden rounded-lg bg-background shadow-sm">
             {typeof image === 'string' ? (
               <img
@@ -74,6 +74,20 @@ const { about } = siteData;
             <div class="p-5">
               <h3 class="font-heading text-lg font-semibold text-text">{name}</h3>
               <p class="text-sm text-text-muted">{role}</p>
+              <div class="mt-3 space-y-1 text-sm">
+                <a
+                  href={`tel:+${number.replace(/\D/g, '')}`}
+                  class="block text-text-muted transition-colors hover:text-accent"
+                >
+                  {number}
+                </a>
+                <a
+                  href={`mailto:${email}`}
+                  class="block break-all text-text-muted transition-colors hover:text-accent"
+                >
+                  {email}
+                </a>
+              </div>
             </div>
           </div>
         ))}

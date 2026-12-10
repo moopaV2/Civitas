@@ -66,47 +66,48 @@ export const siteData = {
   // ── Services ─────────────────────────────────────────────────────────────
   services: [
     {
-      title: 'Smth tuff',
+      title: 'Research & Investigation',
       description:
-        'put smth that sounds good here',
+        'We examine civic issues using credible academic literature, government publications, public datasets, and other reliable sources.',
     },
     {
-      title: 'another thing',
+      title: 'Policy Analysis',
       description:
-        'just keep listing things here idk',
+        'We evaluate existing policies, identify institutional and practical limitations, and examine the factors contributing to persistent social problems.',
     },
     {
-      title: 'another thing',
+      title: 'Policy Recommendations',
       description:
-        'im running out of things to say',
+        'We develop realistic, evidence-based recommendations informed by our findings, emphasizing practical considerations and potential policy implications.',
     },
     {
-      title: 'another one',
+      title: 'Community Perspectives',
       description:
-        'how\'s your day going?',
+        'We seek to incorporate the experiences and perspectives of affected communities through surveys, interviews, and engagement with relevant organizations and stakeholders.',
     },
     {
-      title: 'there\'s more T-T',
+      title: 'Publications & Reports',
       description:
-        "what yall thing about the site",
+        "We communicate our research through structured reports, shorter analytical publications, and accessible summaries intended to inform public understanding.",
     },
     {
-      title: 'finally its done',
+      title: 'Outreach',
       description:
-        'im done :D',
+        'We share our findings with the public through mediums such as social media, community presentations, and public events.',
     },
   ],
 
   // ── About page ───────────────────────────────────────────────────────────
   about: {
     story: [
-      'yap about like civitas',
-      'more yap',
+      'Civitas is the continuation of the San Diego Homelessness Awareness Project (SDHAP), an organization aimed at informing the public on San Diego\'s homlessness situation. But however successful the organization was, its impact was limited, and its reach was capped. Civitas was founded out of the idea that efficient, applicable, and productive research could inform the public far better concerning these issues and address them outright through legislation. As a result, our goal was oriented to effecting change in the system.',
+      'Our organization doesn\’t seek to gain much more than the engagement of our community driven through rigorous research and policy advocacy. Our mission is to develop and communicate structured research that contributes to a more informed understanding of civic issues and the policies intended to address them.',
+      'We seek to bridge the gap between academic inquiry and public understanding by examining these problems, evaluating existing institutional approaches, and grounding it in practical recommendations grounded in evidence.'
     ],
     team: [
-      { name: 'Jayaj Bhatnagar', role: 'Founder & President', image: jayajImage },
-      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', image: sumedhImage },
-      { name: 'theres no 3rd person', role: 'ykw imma glaze myself for making the site', image: 'https://upload.wikimedia.org/wikipedia/en/9/96/Meme_Man_on_transparent_background.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled' },
+      { name: 'Jayaj Bhatnagar', role: 'Founder & President', number: '1 (503) 449-3584', email: 'jayajbhatnagar1@gmail.com', image: jayajImage },
+      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', number: '1 (858) 588-9908', email: 'kotturisumedh@gmail.com', image: sumedhImage },
+      { name: 'theres no 3rd person', role: 'ykw imma glaze myself for making the site', number: '1 (858) 902-0093', email: 'seonyoo.pak@gmail.com', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_obsGkwPIWZEpMYHyh_4_iue1H_nvkt4jfW3lHMft6g&s=10' },
     ],
   },
 
