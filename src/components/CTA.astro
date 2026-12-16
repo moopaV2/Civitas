@@ -9,8 +9,8 @@ interface Props {
 }
 
 const {
-  title = 'Got Any Questions?',
-  description = 'Reach out to us today if you have any questions or comments! We are happy to help and will respond shortly.',
+  title = 'Have a Question or Want to Connect?',
+  description = 'We welcome all inquiries from anyone interested in our work. For research-related inquiries, collaboration opportunities, or general questions, please contact us!',
   buttonText = 'Email Us',
   buttonHref = 'mailto:researchcivitas@gmail.com?subject=Project%20Inquiry',
 } = Astro.props;
@@ -33,10 +33,10 @@ const {
         {buttonText}
       </a>
       <a
-        href={`tel:${siteData.phoneForTel}`}
+        href=/contact/
         class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-2 border-primary-fg/30 px-8 py-3 text-base font-bold text-primary-fg transition-colors hover:border-primary-fg hover:bg-primary-fg/10"
       >
-        Call{" "}{siteData.phoneFormatted}
+        Send Us a Message
       </a>
     </div>
   </div>

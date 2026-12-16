@@ -10,7 +10,7 @@ interface Props {
   topper?: string;
   heading?: string;
   body?: string[];
-  benefits?: string[];
+  principles?: string[];
   ctaLabel?: string;
   ctaHref?: string;
   imageSrc?: ImageMetadata | string;
@@ -19,15 +19,16 @@ interface Props {
 
 const {
   topper = 'Who We Are',
-  heading = 'put like a short description: don\'t go into depth here',
+  heading = 'An Independent Approach to Civic Research',
   body = [
-    'yap yap yap',
-    'more yap',
+    'Civitas is a student-led research organization committed to examining real-world civic challenges through disciplined inquiry and rigor.',
+    'We believe that meaningful public understanding requires more than identifying problems. It requires investigating their causes, evaluating existing evidence, and considering the practical implications of proposed solutions.',
+    'Through collaborative research and publication, Civitas provides students with an opportunity to engage seriously with the institutions, policies, and social conditions that shape their communities.'
   ],
-  benefits = [
-    'put some stats or smth',
-    'as like a list',
-    'i can add more bullets if needed, but i don\'t think it\'s needed',
+  principles = [
+    'Nonpartisan Research',
+    'Applicability-Based Inquiry',
+    'Transparency & Representation',
   ],
   ctaLabel = 'More About Us',
   ctaHref = withBase('/about'),
@@ -61,12 +62,12 @@ const {
         <p class="text-text-muted leading-relaxed">{paragraph}</p>
       ))}
 
-      <!-- Benefits list -->
+      <!-- Principles list -->
       <ul class="space-y-3 pt-2" role="list">
-        {benefits.map((benefit) => (
+        {principles.map((principles) => (
           <li class="flex items-start gap-3">
             <span class="mt-0.5 shrink-0 text-accent font-bold" aria-hidden="true">&check;</span>
-            <span class="text-text">{benefit}</span>
+            <span class="text-text">{principles}</span>
           </li>
         ))}
       </ul>
