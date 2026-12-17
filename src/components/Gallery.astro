@@ -13,12 +13,12 @@ interface Props {
 }
 
 const {
-  topper = "Title",
-  heading = "Bigger title",
-  description = "I'll keep this here in case you guys want to add some pictures. If not, let me know and I'll remove it.",
+  topper = "Social Media",
+  heading = "Raising Awareness",
+  description = "Through our online presence, we advocate and raise awareness for the causes our orgainization researches",
   images = defaultImages,
-  ctaLabel = "View All Work",
-  ctaHref = "/services",
+  ctaLabel = "Follow Us",
+  ctaHref = "https://www.instagram.com/civitas.dnhs/"
 } = Astro.props;
 ---
 
@@ -39,7 +39,7 @@ const {
         images.map(({ src, alt }, idx) => (
           <button
             type="button"
-            class="group relative overflow-hidden rounded-lg aspect-4/3 bg-surface cursor-pointer text-left"
+            class="group relative overflow-hidden rounded-lg aspect-4/5 bg-surface cursor-pointer text-left"
             data-gallery-item
             data-gallery-index={idx}
             aria-label={`View full image: ${alt}`}
@@ -55,7 +55,7 @@ const {
               src={src as any}
               alt={alt}
               width={600}
-              height={450}
+              height={750}
               loading="lazy"
               decoding="async"
               class="relative size-full object-cover opacity-0 transition-all duration-300 group-hover:scale-105"

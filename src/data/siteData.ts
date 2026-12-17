@@ -28,8 +28,8 @@ export const siteData = {
 
   // ── Contact ──────────────────────────────────────────────────────────────
   email: 'researchcivitas@gmail.com',
-  phoneForTel: '503-449-3584',
-  phoneFormatted: '(503) 449-3584',
+  phoneForTel: '',
+  phoneFormatted: '',
   address: {
     lineOne: '16601 Nighthawk Ln',
     lineTwo: 'Room L113',
@@ -111,10 +111,10 @@ export const siteData = {
 
   // ── Trust bar items (homepage strip) ─────────────────────────────────────
   trustItems: [
-    { label: 'Hi' },
-    { label: 'How\'s it going' },
-    { label: 'You can put numbers here too', value: '987986' },
-    { label: 'put like some stats', value: '2,500+' },
+    { label: 'Student-Led Research'},
+    { label: 'Built Without AI'},
+    { label: 'Papers Written', value: '1' },
+    { label: '2026', value: 'Est.' },
   ],
 
   // ── Footer nav columns ──────────────────────────────────────────────────

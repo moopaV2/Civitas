@@ -58,8 +58,8 @@ export const aboutImage: ImageMetadata | undefined = undefined;
 //   kitchen-remodel.jpg    → "Kitchen Remodel"
 //   deck-installation.jpg  → "Deck Installation"
 //
-// Recommended: landscape images, at least 800 × 600 px each.
-// Aim for consistent proportions (4:3 works best with the gallery grid).
+// Recommended: portrait images, at least 800 × 1000 px each.
+// Aim for consistent proportions (4:5 works best with the gallery grid).
 
 export interface GalleryImage {
   src: ImageMetadata | string;
