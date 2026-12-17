@@ -27,8 +27,8 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# ── Netlify CLI cache ─────────────────────────────────────────────────────────
-.netlify/
+# ── Cloudflare CLI cache ─────────────────────────────────────────────────────────
+.cloudflare/
 
 # ── macOS ─────────────────────────────────────────────────────────────────────
 .DS_Store
