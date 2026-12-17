@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 import robotsTxt from 'astro-robots-txt';
 
 export default defineConfig({
-  site: 'https://researchcivitas-lgtm.github.io',
+  site: 'https://dnhscivitas.org',
   base: '/Civitas/',
   trailingSlash: 'always',
 
