@@ -147,9 +147,9 @@ export const siteData = {
   // ── Trust bar items (homepage strip) ─────────────────────────────────────
   trustItems: [
     { label: 'Student-Led Research'},
-    { label: 'Papers Written', value: '1' },
-    { label: '2026', value: 'Est.' },
     { label: 'Built Without AI' },
+    { label: 'Papers Written', value: '1' },
+    { label: '2026', value: 'Est.' }
   ],
 
   // ── Footer nav columns ──────────────────────────────────────────────────
