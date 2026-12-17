@@ -13,6 +13,7 @@
 
 import jayajImage from '../assets/images/jayaj.png';
 import sumedhImage from '../assets/images/sumedh.png';
+import blankProfile from '../assets/images/blankProfile.png';
 
 export const siteData = {
   // ── Business identity ────────────────────────────────────────────────────
@@ -56,13 +57,47 @@ export const siteData = {
   nav: [
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
-    { label: 'Services', href: '/services' },
+    { label: 'Methodology', href: '/methodology' },
     { label: 'Research', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
 
-  // ── Services ─────────────────────────────────────────────────────────────
-  services: [
+  // ── methodology ─────────────────────────────────────────────────────────────
+  methodology: [
+    {
+      title: '01 — Research Development',
+      description:
+        'Each project begins with the identification of a specific civic issue and the formulation of a central research question. Preliminary literature reviews and background research establish the scope of the investigation and identify relevant areas for further inquiry.',
+    },
+    {
+      title: '02 — Source Collection & Documentation',
+      description:
+        'Research materials are collected and organized within a centralized source database (see our research). Our research spreadsheet catalogs relevant academic publications, government reports, public datasets, institutional documentation, and other supporting materials. Sources are organized for reference throughout the research process, allowing findings to be traced back to their original documentation and incorporated into the report with appropriate citations.',
+    },
+    {
+      title: '03 — Research & Analysis',
+      description:
+        'Collected materials are examined and synthesized to identify relevant findings, evaluate existing policies, and develop an understanding of the issue. Quantitative data, academic literature, and institutional reports are used to support the analysis.',
+    },
+    {
+      title: '04 — Report Development',
+      description:
+        'Research findings are developed into a structured policy report. The drafting process involves organizing supporting evidence, evaluating policy implications, formulating recommendations, and reviewing the report for clarity and consistency.',
+    },
+    {
+      title: '05 — Publication',
+      description:
+        "Completed reports are prepared for digital publication and made accessible through the Civitas website. Supplementary research summaries and shorter analytical articles may accompany principal publications.",
+    },
+    {
+      title: 'Outreach',
+      description:
+        'We share our findings with the public through mediums such as social media, community presentations, and public events.',
+    },
+  ],
+
+  // ── Homepage methodology cards — independent from the full methodology page
+  homepageMethodology: [
     {
       title: 'Research & Investigation',
       description:
@@ -103,9 +138,9 @@ export const siteData = {
       'We seek to bridge the gap between academic inquiry and public understanding by examining these problems, evaluating existing institutional approaches, and grounding it in practical recommendations grounded in evidence.'
     ],
     team: [
-      { name: 'Jayaj Bhatnagar', role: 'Founder & President', number: '1 (503) 449-3584', email: 'jayajbhatnagar1@gmail.com', image: jayajImage },
-      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', number: '1 (858) 588-9908', email: 'kotturisumedh@gmail.com', image: sumedhImage },
-      { name: 'theres no 3rd person', role: 'ykw imma glaze myself for making the site', number: '1 (858) 902-0093', email: 'seonyoo.pak@gmail.com', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_obsGkwPIWZEpMYHyh_4_iue1H_nvkt4jfW3lHMft6g&s=10' },
+      { name: 'Jayaj Bhatnagar', role: 'Founder & President', number: '1 (503) 449-3584', email: 'jayajbhatnagar1@gmail.com', image: blankProfile },
+      { name: 'Sumedh Kotturi', role: 'Co-Founder & Vice-President', number: '1 (858) 588-9908', email: 'kotturisumedh@gmail.com', image: blankProfile },
+      { name: 'Seonyoo Pak', role: 'Web Developer', number: '1 (858) 281-9318', email: 'seonyoo.pak@gmail.com', image: blankProfile },
     ],
   },
 
@@ -123,7 +158,7 @@ export const siteData = {
       title: 'Organization',
       links: [
         { label: 'About', href: '/about' },
-        { label: 'Services', href: '/services' },
+        { label: 'Methodology', href: '/methodology' },
         { label: 'Research', href: '/blog' },
       ],
     },

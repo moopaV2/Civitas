@@ -25,6 +25,8 @@ Chronic homelessness in San Diego varies considerably across populations, sugges
   <p>This report uses local quantitative metrics alongside observations of national homelessness intake systems to provide evidence-based commentary. It analyzes previous intake systems and differences in vulnerability placement across household types, examines the effects of coordinated intake systems in identifying and prioritizing individuals experiencing chronic homelessness, and evaluates documented limitations of previous intake systems, including vulnerability-scoring methodologies and assessment practices, and their effects on prioritization outcomes.</p>
 </details>
 
+
+
 ### Supplementary Research
 
 <a href="https://www.instagram.com/p/DfV6aA3FPX_/?img_index=1" target="_blank" rel="noopener noreferrer">County Improvements & VI-SPDAT</a>

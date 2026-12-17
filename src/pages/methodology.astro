@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Banner from '../components/Banner.astro';
+import CTA from '../components/CTA.astro';
+import { brand } from '../config/brand';
+import { siteData } from '../data/siteData';
+
+const { methodology } = siteData;
+---
+
+<BaseLayout title="Methodology" description={}>
+  <Header slot="header" />
+
+  <Banner title="Methodology" />
+
+  <section class="pt-section pb-10 sm:pb-12">
+    <div class="mx-auto max-w-site px-4 sm:px-6">
+      <div class="mx-auto mb-10 max-w-2xl text-center lg:mb-14">
+        <h2 class="font-heading text-h2 font-bold uppercase text-text">Our Research Process</h2>
+        <p class="mt-3 text-text-muted leading-relaxed">
+          Civitas follows a structured research and publication process designed to produce consistent, evidence-based policy reports. Each research cycle begins with a defined research question and progresses through source collection, analysis, report development, and publication.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+        {methodology.map((methodology) => (
+          <div class="flex gap-5 rounded-lg border border-border bg-background p-6 shadow-sm">
+            <div>
+              <h3 class="font-heading text-h3 font-semibold text-text">{methodology.title}</h3>
+              <p class="mt-2 text-text-muted leading-relaxed">{methodology.description}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-background pt-10 pb-section sm:pt-12">
+    <div class="mx-auto max-w-4xl space-y-4 px-4 sm:px-6">
+      <details class="group overflow-hidden rounded-lg border border-border bg-white shadow-sm">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light sm:p-6">
+          <h2 class="font-heading text-h2 font-bold uppercase text-text">Report Structure</h2>
+          <svg
+            class="size-6 shrink-0 text-primary-light transition-transform duration-200 group-open:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6" />
+          </svg>
+        </summary>
+        <div class="border-t border-border px-5 pt-5 pb-6 sm:px-6">
+          <h3 class="font-heading text-h3 font-semibold text-text">Standard Publication Format</h3>
+          <p class="mt-3 text-base leading-relaxed text-text-muted sm:text-lg">
+            Each principal Civitas policy report follows a consistent structure:
+          </p>
+          <ol class="mt-4 list-decimal space-y-2 pl-6 text-base leading-relaxed text-text-muted sm:text-lg">
+            <li><strong class="font-semibold text-text">Executive Summary</strong> — Overview of the research question, principal findings, and recommendations.</li>
+            <li><strong class="font-semibold text-text">Definitions</strong> — Key terms and context to enable understanding of the cited literature.</li>
+            <li><strong class="font-semibold text-text">Introduction</strong> — Presentation of relevant statistics, academic literature, government reports, and supporting evidence.</li>
+            <li><strong class="font-semibold text-text">Methodology</strong> — Strategies used to conduct and collect research and relevant data.</li>
+            <li><strong class="font-semibold text-text">Findings</strong> — Examination and synthesis of the research findings and their policy implications.</li>
+            <li><strong class="font-semibold text-text">Discussion</strong> — Proposed policy approaches informed by the preceding analysis.</li>
+            <li><strong class="font-semibold text-text">Recommendations</strong> — Summary of the investigation and concluding analysis.</li>
+            <li><strong class="font-semibold text-text">Limitations</strong> — Identification of research constraints, gaps in available evidence, and qualifications affecting the findings.</li>
+            <li><strong class="font-semibold text-text">Endnotes</strong> — References and citations for the materials used throughout the report.</li>
+          </ol>
+          <p class="mt-5 text-base leading-relaxed text-text-muted sm:text-lg">
+            Principal reports can be expected to range from 8–15 pages, depending on the scope of the research.
+          </p>
+        </div>
+      </details>
+
+      <details class="group overflow-hidden rounded-lg border border-border bg-white shadow-sm">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light sm:p-6">
+          <h2 class="font-heading text-h2 font-bold uppercase text-text">Publication Cycle</h2>
+          <svg
+            class="size-6 shrink-0 text-primary-light transition-transform duration-200 group-open:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6" />
+          </svg>
+        </summary>
+        <div class="border-t border-border px-5 pt-5 pb-6 sm:px-6">
+          <h3 class="font-heading text-h3 font-semibold text-text">Quarterly Research Production</h3>
+          <div class="mt-5 space-y-4 text-base leading-relaxed text-text-muted sm:text-lg">
+            <p>
+              Civitas operates on a quarterly publication model, with each research cycle spanning approximately two to three months.
+            </p>
+            <p>
+              Each cycle is centered on one principal research project and culminates in the publication of a formal policy report. Shorter analytical articles, research briefs, and summaries may be produced alongside the principal publication.
+            </p>
+            <p>
+              The publication cycle provides a recurring framework for research development, source collection, analytical writing, editorial review, and public dissemination.
+            </p>
+            <p>
+              As Civitas grows, this cycle may shift as plans for legislation, commentary, and other commitments take hold.
+            </p>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <CTA />
+
+  <Footer slot="footer" />
+</BaseLayout>

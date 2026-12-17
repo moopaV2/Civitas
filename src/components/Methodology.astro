@@ -2,7 +2,7 @@
 import { siteData } from '../data/siteData';
 import { withBase } from '../utils/paths';
 
-interface ServiceItem {
+interface MethodologyItem {
   title: string;
   description: string;
   href?: string;
@@ -12,14 +12,14 @@ interface Props {
   topper?: string;
   heading?: string;
   description?: string;
-  services?: ServiceItem[];
+  methodology?: MethodologyItem[];
 }
 
 const {
   topper = 'What We Do',
   heading = 'Community Driven Research',
   description = 'Civitas brings together empirical evidence, community perspectives, and policy analysis to better understand the problems facing our communities through structured research and independent inquiry.',
-  services = siteData.services.map((s) => ({ ...s, href: '/services' })),
+  methodology = siteData.homepageMethodology.map((s) => ({ ...s, href: '/methodology' })),
 } = Astro.props;
 ---
 
@@ -32,14 +32,14 @@ const {
     </div>
 
     <ul class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3" role="list">
-      {services.map((service) => (
+      {methodology.map((methodology) => (
         <li>
           <a
-            href={withBase(service.href || '/services')}
+            href={withBase(methodology.href || '/methodology')}
             class="group flex h-full cursor-pointer flex-col rounded-lg border border-border bg-background p-6 shadow-sm transition-shadow duration-200 hover:shadow-md"
           >
-            <h3 class="font-heading text-h3 font-semibold text-text">{service.title}</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{service.description}</p>
+            <h3 class="font-heading text-h3 font-semibold text-text">{methodology.title}</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{methodology.description}</p>
             <span class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary-light transition-colors group-hover:text-accent" aria-hidden="true">
               Learn more <span class="transition-transform group-hover:translate-x-0.5">&rarr;</span>
             </span>
