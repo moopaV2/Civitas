@@ -29,6 +29,7 @@ const {
 
 const pageTitle = title === brand.name ? title : `${title} — ${brand.name}`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? brand.url);
+const imageURL = new URL(image, Astro.site ?? brand.url);
 ---
 
 <html lang={brand.locale.split('_')[0]} class="scroll-smooth">
@@ -46,14 +47,14 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? brand.url);
     <meta property="og:url"         content={canonicalURL} />
     <meta property="og:title"       content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image"       content={image} />
+    <meta property="og:image"       content={imageURL} />
     <meta property="og:locale"      content={brand.locale} />
 
     <!-- Twitter Card -->
     <meta name="twitter:card"        content="summary_large_image" />
     <meta name="twitter:title"       content={pageTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image"       content={image} />
+    <meta name="twitter:image"       content={imageURL} />
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href={`${import.meta.env.BASE_URL}logo.png`} />
