@@ -58,7 +58,7 @@ export const siteData = {
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Methodology', href: '/methodology' },
-    { label: 'Research', href: '/blog' },
+    { label: 'Research', href: '/research' },
     { label: 'Contact', href: '/contact' },
   ],
 
@@ -159,7 +159,7 @@ export const siteData = {
       links: [
         { label: 'About', href: '/about' },
         { label: 'Methodology', href: '/methodology' },
-        { label: 'Research', href: '/blog' },
+        { label: 'Research', href: '/research' },
       ],
     },
     {

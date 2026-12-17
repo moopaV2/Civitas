@@ -7,14 +7,14 @@ import CTA from '../../components/CTA.astro';
 import { getCollection } from 'astro:content';
 import { brand } from '../../config/brand';
 
-const posts = (await getCollection('blog', ({ data }) => !data.draft))
+const posts = (await getCollection('research', ({ data }) => !data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
-<BaseLayout title="Work" description={`Tips, guides, and news from ${brand.name}. Stay informed about home maintenance and improvement.`}>
+<BaseLayout title="Research" description={`Explore published research and reports from ${brand.name}.`}>
   <Header slot="header" />
 
-  <Banner title="Our Work" />
+  <Banner title="Research" />
 
   <section class="py-section">
     <div class="mx-auto max-w-site px-4 sm:px-6">
@@ -47,7 +47,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
                     )}
                   </div>
                   <h2 class="mt-3 font-heading text-h3 font-semibold text-text group-hover:text-primary-light transition-colors">
-                    <a href={`${import.meta.env.BASE_URL}blog/${post.id}/`} class="after:absolute after:inset-0 relative">
+                    <a href={`${import.meta.env.BASE_URL}research/${post.id}/`} class="after:absolute after:inset-0 relative">
                       {post.data.title}
                     </a>
                   </h2>
