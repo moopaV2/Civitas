@@ -45,13 +45,11 @@ export const siteData = {
     { days: 'Sunday', time: 'Closed' },
   ],
 
-  emergencyService: '24/7 Emergency Service Available',
-
   // ── Social media (set to empty string to hide a link) ────────────────────
   socials: {
-    facebook: 'https://www.facebook.com/',
+    facebook: '',
     instagram: 'https://www.instagram.com/civitas.dnhs/',
-    google: 'https://www.google.com/maps',
+    google: '',
   },
 
   // ── Navigation (add, remove, or reorder as needed) ───────────────────────
@@ -59,7 +57,7 @@ export const siteData = {
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Services', href: '/services' },
-    { label: 'Blog', href: '/blog' },
+    { label: 'Research', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
 
@@ -126,7 +124,7 @@ export const siteData = {
       links: [
         { label: 'About', href: '/about' },
         { label: 'Services', href: '/services' },
-        { label: 'Blog', href: '/blog' },
+        { label: 'Research', href: '/blog' },
       ],
     },
     {
