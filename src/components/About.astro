@@ -1,10 +1,9 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import researchImage from '../assets/images/report/report.png';
 import { aboutImage as localAboutImage } from '../config/images';
 import { withBase } from '../utils/paths';
-
-const PLACEHOLDER = 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=80';
 
 interface Props {
   topper?: string;
@@ -32,7 +31,7 @@ const {
   ],
   ctaLabel = 'More About Us',
   ctaHref = withBase('/about'),
-  imageSrc = localAboutImage ?? PLACEHOLDER,
+  imageSrc = localAboutImage ?? researchImage,
   imageAlt = 'muy tuff',
 } = Astro.props;
 ---
@@ -45,8 +44,8 @@ const {
       <Image
         src={imageSrc as any}
         alt={imageAlt}
-        width={700}
-        height={525}
+        width={929}
+        height={839}
         loading="lazy"
         decoding="async"
         class="size-full object-cover"
