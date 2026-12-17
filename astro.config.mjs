@@ -6,7 +6,7 @@ import robotsTxt from 'astro-robots-txt';
 
 export default defineConfig({
   site: 'https://dnhscivitas.org',
-  base: '/Civitas/',
+  base: '',
   trailingSlash: 'always',
 
   output: 'static',
