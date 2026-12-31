@@ -1,10 +1,10 @@
 {
-  "name": "small-business-starter",
+  "name": "Civitas",
   "type": "module",
   "version": "2.0.0",
-  "description": "Yap yap yap yap",
-  "author": "",
-  "license": "MIT",
+  "description": "Civitas is a nonpartisan, student-led civic research project focused on homelessness. The goal is to build a mini think tank model at the high school level, where students learn how to study real social problems and turn that into structured, evidence-based reports; not opinions or activism.",
+  "author": "Seonyoo Pak",
+  "license": "MIT NON-AI",
   "keywords": [
     "astro",
     "withastro",
@@ -14,9 +14,8 @@
     "tailwindcss",
     "css",
     "ui",
-    "small-business",
-    "starter",
-    "template",
+    "club",
+    "Civitas",
     "view-transitions"
   ],
   "engines": {
@@ -30,14 +29,17 @@
     "test": "playwright test",
     "test:ui": "playwright test --ui",
     "test:perf": "playwright test tests/performance.spec.ts",
-    "test:report": "playwright show-report"
+    "test:report": "playwright show-report",
+    "generate-types": "cf workers types"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^15.0.1",
     "@astrojs/sitemap": "^3.7.4",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.2",
     "astro-robots-txt": "^1.0.0",
+    "cf": "^1.4.0",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {

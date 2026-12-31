@@ -4,12 +4,12 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import robotsTxt from 'astro-robots-txt';
 
+import cloudflare from '@astrojs/cloudflare';
+
 export default defineConfig({
   site: 'https://dnhscivitas.org',
   trailingSlash: 'always',
-
   output: 'static',
-
   integrations: [sitemap(), robotsTxt()],
 
   fonts: [
@@ -40,4 +40,6 @@ export default defineConfig({
       cssMinify: 'lightningcss',
     },
   },
+
+  adapter: cloudflare(),
 });

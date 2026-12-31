@@ -47,3 +47,5 @@ pnpm-debug.log*
 # ── Testing ───────────────────────────────────────────────────────────────────
 playwright-report/
 test-results/
+
+worker-configuration.d.ts
